@@ -11,6 +11,7 @@ import NotFound from "./components/NotFound/NotFound";
 import Shop from "./pages/Shop";
 import Cart from "./pages/Cart";
 import ShopContext from "./components/ShopContext/ShopContext";
+import ChatBot from "./components/ChatBot/ChatBot";
 
 function App() {
   const location = useLocation();
@@ -29,6 +30,7 @@ function App() {
         <Route path="/cart" element={<Cart />} />
         <Route path="/*" element={<NotFound />} />
       </Routes>
+      <ChatBot />
       <Footer />
     </ShopContext>
   );
